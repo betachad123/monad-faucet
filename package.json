@@ -1,0 +1,17 @@
+{
+  "name": "monad-ref-earn-bot",
+  "version": "1.0.0",
+  "description": "Telegram Refer & Earn bot tailored for Monad Testnet communities",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "NODE_ENV=development node bot.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3",
+    "viem": "^2.21.15"
+  }
+}
